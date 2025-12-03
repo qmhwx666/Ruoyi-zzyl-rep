@@ -10,14 +10,14 @@ import com.zzyl.common.core.domain.BaseEntity;
  * 护理等级对象 nursing_level
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 public class NursingLevel extends BaseEntity
 {
     private static final long serialVersionUID = 1L;
 
     /** 主键ID */
-    private Long id;
+    private Integer id;
 
     /** 等级名称 */
     @Excel(name = "等级名称")
@@ -25,7 +25,7 @@ public class NursingLevel extends BaseEntity
 
     /** 护理计划ID */
     @Excel(name = "护理计划ID")
-    private Long lplanId;
+    private Integer lplanId;
 
     /** 护理费用 */
     @Excel(name = "护理费用")
@@ -39,12 +39,12 @@ public class NursingLevel extends BaseEntity
     @Excel(name = "等级说明")
     private String description;
 
-    public void setId(Long id) 
+    public void setId(Integer id) 
     {
         this.id = id;
     }
 
-    public Long getId() 
+    public Integer getId() 
     {
         return id;
     }
@@ -57,12 +57,12 @@ public class NursingLevel extends BaseEntity
     {
         return name;
     }
-    public void setLplanId(Long lplanId) 
+    public void setLplanId(Integer lplanId) 
     {
         this.lplanId = lplanId;
     }
 
-    public Long getLplanId() 
+    public Integer getLplanId() 
     {
         return lplanId;
     }

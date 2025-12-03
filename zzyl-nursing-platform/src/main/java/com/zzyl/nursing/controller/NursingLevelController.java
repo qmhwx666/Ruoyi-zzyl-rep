@@ -25,7 +25,7 @@ import com.zzyl.common.core.page.TableDataInfo;
  * 护理等级Controller
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 @RestController
 @RequestMapping("/nursing/nursingLevel")
@@ -64,7 +64,7 @@ public class NursingLevelController extends BaseController
      */
     @PreAuthorize("@ss.hasPermi('nursing:nursingLevel:query')")
     @GetMapping(value = "/{id}")
-    public AjaxResult getInfo(@PathVariable("id") Long id)
+    public AjaxResult getInfo(@PathVariable("id") Integer id)
     {
         return success(nursingLevelService.selectNursingLevelById(id));
     }
@@ -97,7 +97,7 @@ public class NursingLevelController extends BaseController
     @PreAuthorize("@ss.hasPermi('nursing:nursingLevel:remove')")
     @Log(title = "护理等级", businessType = BusinessType.DELETE)
 	@DeleteMapping("/{ids}")
-    public AjaxResult remove(@PathVariable Long[] ids)
+    public AjaxResult remove(@PathVariable Integer[] ids)
     {
         return toAjax(nursingLevelService.deleteNursingLevelByIds(ids));
     }

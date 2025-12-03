@@ -12,7 +12,7 @@ import com.zzyl.nursing.service.INursingLevelService;
  * 护理等级Service业务层处理
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 @Service
 public class NursingLevelServiceImpl implements INursingLevelService 
@@ -27,7 +27,7 @@ public class NursingLevelServiceImpl implements INursingLevelService
      * @return 护理等级
      */
     @Override
-    public NursingLevel selectNursingLevelById(Long id)
+    public NursingLevel selectNursingLevelById(Integer id)
     {
         return nursingLevelMapper.selectNursingLevelById(id);
     }
@@ -77,7 +77,7 @@ public class NursingLevelServiceImpl implements INursingLevelService
      * @return 结果
      */
     @Override
-    public int deleteNursingLevelByIds(Long[] ids)
+    public int deleteNursingLevelByIds(Integer[] ids)
     {
         return nursingLevelMapper.deleteNursingLevelByIds(ids);
     }
@@ -89,7 +89,7 @@ public class NursingLevelServiceImpl implements INursingLevelService
      * @return 结果
      */
     @Override
-    public int deleteNursingLevelById(Long id)
+    public int deleteNursingLevelById(Integer id)
     {
         return nursingLevelMapper.deleteNursingLevelById(id);
     }

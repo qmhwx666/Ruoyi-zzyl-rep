@@ -25,7 +25,7 @@ import com.zzyl.common.core.page.TableDataInfo;
  * 护理计划Controller
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 @RestController
 @RequestMapping("/nursing/nursingPlan")
@@ -64,7 +64,7 @@ public class NursingPlanController extends BaseController
      */
     @PreAuthorize("@ss.hasPermi('nursing:nursingPlan:query')")
     @GetMapping(value = "/{id}")
-    public AjaxResult getInfo(@PathVariable("id") Long id)
+    public AjaxResult getInfo(@PathVariable("id") Integer id)
     {
         return success(nursingPlanService.selectNursingPlanById(id));
     }
@@ -97,7 +97,7 @@ public class NursingPlanController extends BaseController
     @PreAuthorize("@ss.hasPermi('nursing:nursingPlan:remove')")
     @Log(title = "护理计划", businessType = BusinessType.DELETE)
 	@DeleteMapping("/{ids}")
-    public AjaxResult remove(@PathVariable Long[] ids)
+    public AjaxResult remove(@PathVariable Integer[] ids)
     {
         return toAjax(nursingPlanService.deleteNursingPlanByIds(ids));
     }

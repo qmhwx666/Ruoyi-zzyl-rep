@@ -12,7 +12,7 @@ import com.zzyl.nursing.service.INursingPlanService;
  * 护理计划Service业务层处理
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 @Service
 public class NursingPlanServiceImpl implements INursingPlanService 
@@ -27,7 +27,7 @@ public class NursingPlanServiceImpl implements INursingPlanService
      * @return 护理计划
      */
     @Override
-    public NursingPlan selectNursingPlanById(Long id)
+    public NursingPlan selectNursingPlanById(Integer id)
     {
         return nursingPlanMapper.selectNursingPlanById(id);
     }
@@ -77,7 +77,7 @@ public class NursingPlanServiceImpl implements INursingPlanService
      * @return 结果
      */
     @Override
-    public int deleteNursingPlanByIds(Long[] ids)
+    public int deleteNursingPlanByIds(Integer[] ids)
     {
         return nursingPlanMapper.deleteNursingPlanByIds(ids);
     }
@@ -89,7 +89,7 @@ public class NursingPlanServiceImpl implements INursingPlanService
      * @return 结果
      */
     @Override
-    public int deleteNursingPlanById(Long id)
+    public int deleteNursingPlanById(Integer id)
     {
         return nursingPlanMapper.deleteNursingPlanById(id);
     }

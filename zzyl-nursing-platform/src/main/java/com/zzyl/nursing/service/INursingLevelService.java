@@ -7,7 +7,7 @@ import com.zzyl.nursing.domain.NursingLevel;
  * 护理等级Service接口
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 public interface INursingLevelService 
 {
@@ -17,7 +17,7 @@ public interface INursingLevelService
      * @param id 护理等级主键
      * @return 护理等级
      */
-    public NursingLevel selectNursingLevelById(Long id);
+    public NursingLevel selectNursingLevelById(Integer id);
 
     /**
      * 查询护理等级列表
@@ -49,7 +49,7 @@ public interface INursingLevelService
      * @param ids 需要删除的护理等级主键集合
      * @return 结果
      */
-    public int deleteNursingLevelByIds(Long[] ids);
+    public int deleteNursingLevelByIds(Integer[] ids);
 
     /**
      * 删除护理等级信息
@@ -57,5 +57,5 @@ public interface INursingLevelService
      * @param id 护理等级主键
      * @return 结果
      */
-    public int deleteNursingLevelById(Long id);
+    public int deleteNursingLevelById(Integer id);
 }

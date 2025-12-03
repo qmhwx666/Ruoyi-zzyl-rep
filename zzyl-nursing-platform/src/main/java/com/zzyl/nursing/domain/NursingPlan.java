@@ -9,18 +9,18 @@ import com.zzyl.common.core.domain.BaseEntity;
  * 护理计划对象 nursing_plan
  * 
  * @author ruoyi
- * @date 2025-12-02
+ * @date 2025-12-03
  */
 public class NursingPlan extends BaseEntity
 {
     private static final long serialVersionUID = 1L;
 
     /** 编号 */
-    private Long id;
+    private Integer id;
 
     /** 排序号 */
     @Excel(name = "排序号")
-    private Long sortNo;
+    private Integer sortNo;
 
     /** 名称 */
     @Excel(name = "名称")
@@ -28,23 +28,23 @@ public class NursingPlan extends BaseEntity
 
     /** 状态 0禁用 1启用 */
     @Excel(name = "状态 0禁用 1启用")
-    private Long status;
+    private Integer status;
 
-    public void setId(Long id) 
+    public void setId(Integer id) 
     {
         this.id = id;
     }
 
-    public Long getId() 
+    public Integer getId() 
     {
         return id;
     }
-    public void setSortNo(Long sortNo) 
+    public void setSortNo(Integer sortNo) 
     {
         this.sortNo = sortNo;
     }
 
-    public Long getSortNo() 
+    public Integer getSortNo() 
     {
         return sortNo;
     }
@@ -57,12 +57,12 @@ public class NursingPlan extends BaseEntity
     {
         return planName;
     }
-    public void setStatus(Long status) 
+    public void setStatus(Integer status) 
     {
         this.status = status;
     }
 
-    public Long getStatus() 
+    public Integer getStatus() 
     {
         return status;
     }
